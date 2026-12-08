@@ -6,11 +6,21 @@ import type { Achievement } from './types';
  * - image: file in /public/images/certificates/ — clicking the card opens it.
  * - url: a verification / credential link (shown as "Verify credential").
  *
- * Privacy: the Pixel CDL certificate image is intentionally NOT published,
- * because it shows a national ID number and date of birth. To show it, add a
- * copy with those details blurred and set its `image`.
+ * Privacy: the published Pixel CDL image has the national number, ID number and
+ * date of birth blurred. Always blur personal identifiers before adding an image.
  */
 export const achievements: Achievement[] = [
+  {
+    kind: 'certificate',
+    icon: 'marketing',
+    title: 'Life Skills, Digital Marketing & Freelancing',
+    issuer: 'Ajyal Association for Creativity & Development · PNGO · UNDP',
+    date: 'Sep – Nov 2026',
+    sortDate: '2026-11-20',
+    hours: '80 training hours',
+    note: 'Certificate of participation, Stabilization Response Mechanism project in Gaza',
+    image: '/images/certificates/ajyal-undp-life-skills-2026.jpg',
+  },
   {
     kind: 'course',
     icon: 'design',
@@ -40,6 +50,7 @@ export const achievements: Achievement[] = [
     sortDate: '2021-03-22',
     hours: '50 training hours',
     note: 'Grade: Excellent. Centre licensed by the Ministry of Education and Higher Education',
+    image: '/images/certificates/pixel-cdl-2021.jpg',
   },
   {
     kind: 'course',

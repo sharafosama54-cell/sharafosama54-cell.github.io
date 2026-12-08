@@ -10,6 +10,7 @@ import {
   FlaskConical,
   GraduationCap,
   HeartPulse,
+  Megaphone,
   Monitor,
   PenTool,
   X,
@@ -29,6 +30,7 @@ const subjectIcon: Record<AchievementIcon, LucideIcon> = {
   computer: Monitor,
   health: HeartPulse,
   education: GraduationCap,
+  marketing: Megaphone,
 };
 
 const kindIcon: Record<AchievementKind, LucideIcon> = {

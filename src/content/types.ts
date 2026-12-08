@@ -74,7 +74,7 @@ export interface JourneyEntry {
 export type AchievementKind = 'certificate' | 'course' | 'award' | 'participation';
 
 /** Subject icon shown on the certificate card. */
-export type AchievementIcon = 'design' | 'science' | 'computer' | 'health' | 'education';
+export type AchievementIcon = 'design' | 'science' | 'computer' | 'health' | 'education' | 'marketing';
 
 export interface Achievement {
   kind: AchievementKind;

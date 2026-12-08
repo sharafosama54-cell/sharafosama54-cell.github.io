@@ -221,6 +221,13 @@ export const arJourney: Text<JourneyEntry>[] = [
 /** Same order as achievements.ts */
 export const arAchievements: Text<Achievement>[] = [
   {
+    title: 'المهارات الحياتية والتسويق الرقمي والعمل الحر',
+    issuer: 'جمعية أجيال للإبداع والتطوير · شبكة المنظمات الأهلية · UNDP',
+    date: 'سبتمبر – نوفمبر 2026',
+    hours: '80 ساعة تدريبية',
+    note: 'شهادة مشاركة ضمن مشروع آلية الاستجابة لتحقيق الاستقرار في غزة',
+  },
+  {
     title: 'تصميم تجربة وواجهة المستخدم UX/UI',
     issuer: 'معهد Learn More للتدريب والتطوير',
     date: 'نوفمبر 2025 – يناير 2026',
